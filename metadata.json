@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Try-On Studio",
+  "description": "An AI-powered application that allows users to virtually try on clothing. Upload an image of a garment and a model, specify the scene and style, and generate a photorealistic image of the model wearing the clothing.",
+  "requestFramePermissions": []
+}
